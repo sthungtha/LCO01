@@ -1,0 +1,1 @@
+ls: cannot access 'nonexistenfile': No such file or directory

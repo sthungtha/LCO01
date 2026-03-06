@@ -1,0 +1,6 @@
+C:\Users\stung\CD1V1\LCO01\Module 1\Activity2\DirectoryVisualisation\directory_structure.txt
+C:\Users\stung\CD1V1\LCO01\Module 1\Activity2\DirectoryVisualisation\main
+C:\Users\stung\CD1V1\LCO01\Module 1\Activity2\DirectoryVisualisation\main\docs
+C:\Users\stung\CD1V1\LCO01\Module 1\Activity2\DirectoryVisualisation\main\index.html
+C:\Users\stung\CD1V1\LCO01\Module 1\Activity2\DirectoryVisualisation\main\docs\instructions.md
+C:\Users\stung\CD1V1\LCO01\Module 1\Activity2\DirectoryVisualisation\main\docs\readme.txt
